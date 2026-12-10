@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tahmina Akter | Academic Portfolio</title>
+<meta name="description" content="4th year student of Sciences of Hadith and Islamic Studies, International Islamic University Chittagong.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f1f5f3; --card:#ffffff; --ink:#14272a; --muted:#587072;
+    --deep:#0a2f33; --deep2:#146064; --gold:#b98f33; --gold2:#e6c571; --line:#d6e1de; --chip:#e3efec;
+    --display:"Playfair Display",Georgia,serif; --serif:"Literata",Georgia,serif;
+    --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--paper:#091415; --card:#112224; --ink:#e8f1f0; --muted:#9cb4b4; --deep:#061f22; --deep2:#0e4448; --gold:#d9b25c; --gold2:#f0d58f; --line:#24403f; --chip:#193335}
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:var(--serif);background:var(--paper);color:var(--ink);line-height:1.75;font-size:17px}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:3px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#000;padding:8px 14px;z-index:60;font-family:var(--sans)}
+  .skip:focus{left:8px}
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:50}
+
+  /* HERO */
+  .hero{position:relative;overflow:hidden;color:#f2f8f7;padding:96px 24px 150px;
+    background:radial-gradient(circle at 80% 15%,rgba(230,197,113,.30),transparent 42%),
+               radial-gradient(circle at 10% 100%,rgba(20,96,100,.9),transparent 55%),
+               linear-gradient(165deg,var(--deep),#0c4044)}
+  .pattern{position:absolute;inset:0;opacity:.9;pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23e6c571' stroke-opacity='.17'%3E%3Cpath d='M48 8l11.4 27.5L88 48 59.4 60.5 48 88 36.6 60.5 8 48l28.6-12.5z'/%3E%3Cpath d='M48 24v48M24 48h48'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-image:radial-gradient(ellipse at 75% 30%,#000,transparent 70%);mask-image:radial-gradient(ellipse at 75% 30%,#000,transparent 70%)}
+  .bigstar{position:absolute;right:-120px;top:-60px;width:520px;height:520px;opacity:.16;animation:spin 140s linear infinite;pointer-events:none}
+  .hero-in{position:relative;max-width:960px;margin:0 auto;display:flex;align-items:center;gap:44px;animation:rise .9s ease both}
+  .mono{flex:none;width:158px;height:158px;filter:drop-shadow(0 10px 28px rgba(0,0,0,.35))}
+  .mono text{font-family:var(--display);font-weight:700;font-size:46px;fill:url(#g)}
+  .hero h1{font-family:var(--display);font-size:clamp(2.5rem,7vw,4.4rem);line-height:1.05;font-weight:700;letter-spacing:-.01em;
+    background:linear-gradient(100deg,#fff 30%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{margin-top:16px;font-size:1.18rem;color:#dbe9e7}
+  .uni{margin-top:2px;font-family:var(--sans);font-size:.96rem;color:var(--gold2)}
+  .hero-links{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;font-family:var(--sans);font-size:.93rem}
+  .hero-links a{padding:11px 22px;border:1px solid rgba(255,255,255,.42);border-radius:999px;text-decoration:none;backdrop-filter:blur(4px);transition:background .2s,transform .2s}
+  .hero-links a.solid{background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:transparent;color:#1b2210;font-weight:600}
+  .hero-links a:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+  .hero-links a.solid:hover{background:linear-gradient(135deg,#f3dca0,#c79b3b)}
+  @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav ul{list-style:none;max-width:960px;margin:0 auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto;font-family:var(--sans);font-size:.9rem}
+  nav a{display:block;padding:15px 14px;text-decoration:none;color:var(--muted);white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s}
+  nav a:hover,nav a.on{color:var(--ink);border-bottom-color:var(--gold)}
+
+  /* FACTS */
+  .facts{max-width:960px;margin:-76px auto 0;padding:0 20px;position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 14px 34px rgba(10,47,51,.14);text-align:center}
+  .fact b{display:block;font-family:var(--display);font-size:1.45rem;color:var(--deep2);line-height:1.2}
+  .fact span{font-family:var(--sans);font-size:.8rem;color:var(--muted)}
+  @media (prefers-color-scheme:dark){.fact b{color:var(--gold2)}}
+
+  /* MAIN */
+  main{max-width:960px;margin:0 auto;padding:10px 20px 60px}
+  .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:34px 36px;margin-top:26px;box-shadow:0 8px 26px rgba(10,47,51,.06);overflow:hidden;transition:box-shadow .25s,transform .25s}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--gold2),var(--gold))}
+  .card:hover{box-shadow:0 16px 38px rgba(10,47,51,.12);transform:translateY(-2px)}
+  .card>h2{font-family:var(--display);font-size:1.5rem;font-weight:700;color:var(--deep);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+  .card>h2 .ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--chip);display:grid;place-items:center}
+  .card>h2 svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  @media (prefers-color-scheme:dark){.card>h2{color:var(--gold2)}}
+  .card p+p{margin-top:12px}
+  .lead{font-size:1.1rem}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease,box-shadow .25s}
+  .reveal.in{opacity:1;transform:none}
+
+  /* TIMELINE */
+  .timeline{position:relative;padding-left:32px}
+  .timeline::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--gold),var(--line))}
+  .step{position:relative}
+  .step+.step{margin-top:28px}
+  .step::before{content:"";position:absolute;left:-32px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--card);border:4px solid var(--gold);box-shadow:0 0 0 5px var(--chip)}
+  .step h3{font-size:1.08rem;font-weight:600;line-height:1.4}
+  .meta{font-family:var(--sans);font-size:.92rem;color:var(--muted);line-height:1.6;margin-top:2px}
+  .badge{display:inline-block;margin-top:10px;margin-right:6px;padding:3px 14px;border-radius:999px;background:var(--chip);font-family:var(--sans);font-size:.82rem;font-weight:600;color:var(--deep2)}
+  @media (prefers-color-scheme:dark){.badge{color:var(--gold2)}}
+
+  /* RESEARCH */
+  .topic{position:relative;padding:26px 28px 26px 70px;border-radius:12px;background:linear-gradient(135deg,var(--chip),transparent 80%);border:1px solid var(--line)}
+  .topic::before{content:"\201C";position:absolute;left:18px;top:-2px;font-family:var(--display);font-size:5.2rem;line-height:1;color:var(--gold)}
+  .topic h3{font-family:var(--display);font-size:1.45rem;font-weight:500;font-style:italic;line-height:1.4}
+
+  /* ACTIVITIES */
+  .acts{list-style:none;display:grid;gap:14px}
+  .acts li{display:flex;gap:14px;align-items:flex-start}
+  .acts li::before{content:"";flex:none;width:10px;height:10px;margin-top:11px;background:linear-gradient(135deg,var(--gold2),var(--gold));transform:rotate(45deg)}
+
+  /* CONTACT */
+  .contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .contacts a{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-family:var(--sans);font-size:.92rem;word-break:break-all;background:var(--paper);transition:border-color .2s,transform .2s,box-shadow .2s}
+  .contacts a:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 10px 22px rgba(10,47,51,.1)}
+  .contacts .ci{flex:none;width:42px;height:42px;border-radius:50%;background:var(--chip);display:grid;place-items:center}
+  .contacts svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .contacts small{display:block;color:var(--muted);font-size:.76rem}
+
+  .divider{display:flex;align-items:center;gap:14px;max-width:960px;margin:44px auto 0;padding:0 20px;color:var(--gold)}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+  .divider i{width:10px;height:10px;background:currentColor;transform:rotate(45deg)}
+  footer{text-align:center;padding:10px 16px 34px;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+  #top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);color:#17210f;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:45}
+  #top.show{opacity:1;pointer-events:auto}
+
+  @media (max-width:720px){
+    body{font-size:16px}
+    .hero{padding:60px 20px 130px}
+    .hero-in{flex-direction:column;align-items:flex-start;gap:22px}
+    .mono{width:108px;height:108px}
+    .bigstar{width:340px;height:340px;right:-120px}
+    .facts{grid-template-columns:1fr;margin-top:-60px;gap:10px}
+    .fact{padding:14px;display:flex;justify-content:space-between;align-items:center;text-align:left}
+    .card{padding:26px 20px 26px 24px}
+    .topic{padding:22px 18px 22px 54px}.topic::before{left:12px;font-size:4rem}
+  }
+  @media print{
+    nav,.hero-links,.skip,#top,#progress,.bigstar,.pattern,.mono,.facts{display:none}
+    .hero{background:none;color:#000;padding:0 0 12px}.hero h1{color:#000;background:none}
+    .role,.uni{color:#333}body{background:#fff}.card{box-shadow:none;break-inside:avoid;opacity:1;transform:none}.reveal{opacity:1;transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}.hero-in,.bigstar{animation:none}.reveal{opacity:1;transform:none;transition:none}
+    .card,.contacts a,.hero-links a{transition:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="progress"></div>
+
+<header class="hero">
+  <div class="pattern"></div>
+  <svg class="bigstar" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#e6c571" stroke-width="1"><path d="M100 10l22 53 56 .5-45 34 17 54-50-32-50 32 17-54-45-34 56-.5z"/><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="40"/></g></svg>
+  <div class="hero-in">
+    <svg class="mono" viewBox="0 0 150 150" role="img" aria-label="TA monogram">
+      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff2c9"/><stop offset="1" stop-color="#d9b25c"/></linearGradient></defs>
+      <path d="M75 4l15 22 26-6 4 27 26 8-14 23 14 23-26 8-4 27-26-6-15 22-15-22-26 6-4-27-26-8 14-23-14-23 26-8 4-27 26 6z" fill="rgba(255,255,255,.07)" stroke="#e6c571" stroke-width="2"/>
+      <circle cx="75" cy="75" r="44" fill="none" stroke="#e6c571" stroke-opacity=".5"/>
+      <text x="75" y="91" text-anchor="middle">TA</text>
+    </svg>
+    <div>
+      <h1>Tahmina Akter</h1>
+      <p class="role">Student of Sciences of Hadith and Islamic Studies</p>
+      <p class="uni">International Islamic University Chittagong</p>
+      <div class="hero-links">
+        <a class="solid" href="mailto:tahminaakter6564@gmail.com">Email me</a>
+        <a href="https://github.com/tahminaakter2002">GitHub</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="facts">
+  <div class="fact"><b>4th year</b><span>B.A. (Honours)</span></div>
+  <div class="fact"><b>Hadith</b><span>Field of study</span></div>
+  <div class="fact"><b>GPA 4.70</b><span>HSC, 2021</span></div>
+</div>
+
+<nav aria-label="Sections">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#activities">Activities</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+
+  <section class="card reveal" id="about">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span>About me</h2>
+    <p class="lead">I am a 4th year student of Sciences of Hadith and Islamic Studies at International Islamic University Chittagong, with a strong interest in Hadith and Islamic studies.</p>
+    <p>My future aspiration is to pursue higher studies and contribute to the field of Islam.</p>
+  </section>
+
+  <section class="card reveal" id="education">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></span>Education</h2>
+    <div class="timeline">
+      <div class="step">
+        <h3>B.A. (Honours) in Sciences of Hadith and Islamic Studies</h3>
+        <p class="meta">International Islamic University Chittagong</p>
+        <span class="badge">Current student</span><span class="badge">4th year</span>
+      </div>
+      <div class="step">
+        <h3>Higher Secondary Certificate (HSC)</h3>
+        <p class="meta">Anayet Bazar Mohila College</p>
+        <span class="badge">GPA 4.70</span><span class="badge">Passed 2021</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card reveal" id="research">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/></svg></span>Research</h2>
+    <div class="topic">
+      <h3>The Rights of Parents in the Light of Hadith</h3>
+      <p class="meta">Research topic, Sciences of Hadith and Islamic Studies</p>
+    </div>
+  </section>
+
+  <section class="card reveal" id="activities">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></span>Activities</h2>
+    <ul class="acts">
+      <li>Academic assignments, presentations and coursework</li>
+      <li>Participation in educational, cultural and academic activities</li>
+    </ul>
+  </section>
+
+  <section class="card reveal" id="contact">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>Contact</h2>
+    <div class="contacts">
+      <a href="mailto:tahminaakter6564@gmail.com"><span class="ci"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small>tahminaakter6564@gmail.com</span></a>
+      <a href="tel:+8801623165642"><span class="ci"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><small>Phone</small>01623165642</span></a>
+      <a href="https://github.com/tahminaakter2002"><span class="ci"><svg viewBox="0 0 24 24"><path d="M8 18l-5-6 5-6M16 6l5 6-5 6"/></svg></span><span><small>GitHub</small>github.com/tahminaakter2002</span></a>
+    </div>
+  </section>
+
+</main>
+
+<div class="divider"><i></i></div>
+<footer>© 2026 Tahmina Akter. Academic Portfolio.</footer>
+<button id="top" aria-label="Back to top">&#8593;</button>
+
+<script>
+  var bar=document.getElementById('progress'),topBtn=document.getElementById('top');
+  function onScroll(){
+    var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+    topBtn.classList.toggle('show',h.scrollTop>500);
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  topBtn.addEventListener('click',function(){scrollTo({top:0})});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+    var links=document.querySelectorAll('nav a'),so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('main section').forEach(function(s){so.observe(s)});
+  }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+</script>
+</body>
+</html>
